@@ -1,0 +1,45 @@
+{
+  "name": "Kathr Mosci",
+  "email": "kathrmosci@gmail.com",
+  "phone": "(683) 661 2900",
+  "dateOfBirth": null,
+  "gender": null,
+  "currentAddress": "East Missouritown, 91845, North Carolina",
+  "permanentAddress": null,
+  "skills": [
+    "User Research - Expert",
+    "UX Design - Expert",
+    "Usability Testing - Expert",
+    "Wireframing - Expert",
+    "Prototyping - Expert",
+    "Interaction Design - Expert"
+  ],
+  "workExperience": [
+    {
+      "company": "Google",
+      "designation": "User Experience Manager",
+      "startDate": "March 2023",
+      "endDate": null,
+      "current": true,
+      "description": "Developed user-friendly interfaces for multiple company websites, achieving an 85% satisfaction rate among customers. Leveraged research and data to develop user-friendly web design, increasing user engagement by 20%. Collaborated with developers, product managers, and marketing teams to design intuitive user experiences."
+    },
+    {
+      "company": "Google",
+      "designation": "User Experience Manager",
+      "startDate": "May 2021",
+      "endDate": "February 2023",
+      "current": false,
+      "description": "Managed the user experience of multiple mobile applications, ensuring high usability and usability ratings. Conducted user surveys and focus groups to gain insights into user preferences and experiences. Performed usability testing and implemented feedback for product enhancements."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "degree": "Master of Science in Human-Computer Interaction",
+      "fieldOfStudy": "Human-Computer Interaction",
+      "startYear": "2017",
+      "endYear": "2021",
+      "grade": null
+    }
+  ]
+}

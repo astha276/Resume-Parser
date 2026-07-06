@@ -1,0 +1,44 @@
+{
+  "name": "Rachel Diaz",
+  "email": "email@youremail.com",
+  "phone": "123-456-7890",
+  "dateOfBirth": null,
+  "gender": null,
+  "currentAddress": "4759 Sundydale Lane, Plano, Texas, United States, 75071",
+  "permanentAddress": null,
+  "skills": [
+    "User-Centered Design",
+    "Ruby on Rails",
+    "JavaScript",
+    "UX Design",
+    "Front-End Development"
+  ],
+  "workExperience": [
+    {
+      "company": "Front-End Development Solutions Inc., Seattle, WA",
+      "designation": "User Interface (UI) Developer",
+      "startDate": "August 2018",
+      "endDate": null,
+      "current": true,
+      "description": "Manage and execute projects to develop UI and front end applications for client accounts valued at $150K-$300K, ensure compatibility across Android and iPhone mobile devices, and conduct wireframing and prototyping. Coordinate cross-functionally with UX designers, UI developers, and software engineers to perform code reviews to ensure optimal functionality for applications and features. Analyze user feedback and identify opportunities to refine UI and UX design, resulting in a user satisfaction rating of 90% on surveys."
+    },
+    {
+      "company": "Seattle Web Pros, Seattle, WA",
+      "designation": "User Interface (UI) Developer",
+      "startDate": "May 2016",
+      "endDate": "August 2018",
+      "current": false,
+      "description": "Conducted wireframing, prototyping, and UI development for the build-out of custom websites for businesses using Ruby on Rails and HTML. Utilized user-centered design principles to ensure a quality user experience and coordinated with the web development team to refine UI based on customer response."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Seattle, Seattle, WA",
+      "degree": "Bachelor of Science",
+      "fieldOfStudy": "Web Development",
+      "startYear": "2012",
+      "endYear": "2016",
+      "grade": "3.7"
+    }
+  ]
+}

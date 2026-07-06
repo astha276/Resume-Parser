@@ -1,0 +1,142 @@
+{
+  "personal_info": {
+    "full_name": "Isabel Mercado",
+    "title": "Marketing Manager",
+    "summary": null
+  },
+  "contact": {
+    "phone": [
+      "123-456-7890"
+    ],
+    "email": [
+      "hello@reallygreatsite.com"
+    ],
+    "location": "Any City",
+    "linkedin": null,
+    "github": null,
+    "portfolio": null,
+    "other_links": []
+  },
+  "education": [
+    {
+      "degree": "Bachelor",
+      "field_of_study": "Business Management",
+      "institution": "Wardiere University",
+      "location": null,
+      "start_date": "2020",
+      "end_date": "2023",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    },
+    {
+      "degree": "Bachelor",
+      "field_of_study": "Business Management",
+      "institution": "Wardiere University",
+      "location": null,
+      "start_date": "2016",
+      "end_date": "2020",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    },
+    {
+      "degree": "Bachelor",
+      "field_of_study": "Business Management",
+      "institution": "Wardiere University",
+      "location": null,
+      "start_date": "2012",
+      "end_date": "2016",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    }
+  ],
+  "experience": [
+    {
+      "company": "Arowwai Industries",
+      "position": "Product Design Manager",
+      "location": null,
+      "start_date": "2020",
+      "end_date": "2023",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sit amet sem nec risus egestas accumsan. In enim nunc, tincidunt ut quam eget, luctus sollicitudin neque."
+      ],
+      "achievements": [],
+      "technologies_used": []
+    },
+    {
+      "company": "Ingoude Company",
+      "position": "Product Design Manager",
+      "location": null,
+      "start_date": "2019",
+      "end_date": "2020",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sit amet sem nec risus egestas accumsan. In enim nunc, tincidunt ut quam eget, luctus sollicitudin neque."
+      ],
+      "achievements": [],
+      "technologies_used": []
+    },
+    {
+      "company": "Timmerman Industries",
+      "position": "Product Design Manager",
+      "location": null,
+      "start_date": "2017",
+      "end_date": "2019",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sit amet sem nec risus egestas accumsan. In enim nunc, tincidunt ut quam eget, luctus sollicitudin neque."
+      ],
+      "achievements": [],
+      "technologies_used": []
+    }
+  ],
+  "skills": {
+    "technical": [],
+    "soft": [
+      "Management Skills",
+      "Creativity",
+      "Digital Marketing",
+      "Negotiation",
+      "Critical Thinking",
+      "Leadership"
+    ],
+    "languages": [
+      "Spanish",
+      "Arabic",
+      "English"
+    ],
+    "certifications": []
+  },
+  "projects": [],
+  "publications": [],
+  "awards": [
+    {
+      "title": "The Best Employee of the Year",
+      "issuer": "Ingoude Company",
+      "date": "Oct 2019",
+      "description": null
+    },
+    {
+      "title": "The Best Employee of the Year",
+      "issuer": "Timmerman Industries",
+      "date": "May 2015",
+      "description": null
+    }
+  ],
+  "volunteer": [],
+  "metadata": {
+    "total_experience_years": 6,
+    "seniority_level": "Mid",
+    "primary_domain": "Marketing",
+    "parser_notes": "Typo in 'Experience' section title ('Ex pe rnce') and 'Education' section title ('E ducation'). All experience and education descriptions are placeholder 'Lorem ipsum' text. There is a discrepancy between the stated main title 'Marketing Manager' and all listed experience roles being 'Product Design Manager'."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Ashique Nanjappa",
+  "email": "ashique205@gmail.com",
+  "phone": "+91-8197050762",
+  "dateOfBirth": null,
+  "gender": null,
+  "currentAddress": null,
+  "permanentAddress": null,
+  "skills": [
+    "Agile",
+    "Testing"
+  ],
+  "workExperience": [
+    {
+      "company": "Junior UI",
+      "designation": "Professional Personnel",
+      "startDate": "2017",
+      "endDate": "2018",
+      "current": false,
+      "description": " Redesigned Vumonic's expense app, improving user satisfaction  Created presentation materials used in stakeholder meetings, that communicated design concepts adn anticipated impacts  Analysed user feedback to identify pain points, assisting in the design revisions of the product interface."
+    }
+  ],
+  "education": [
+    {
+      "institution": "2010-2013 Contact ashique205@gmail.com +91-8197050762 Linkedin.com Key Achievements Redesigned a failing payment process, boosting user retention by 30%, saving the business £16,000 per week. Improved stakeholder satisfaction by implementing design strategy and clarity Improved product accessibility, addressing key issues in EU and NA regions, and achieved 70% compliance.  Redesigned INTO’s Agent Dashboard. Increasing user satisfaction by 9%  Led user research across 10+ countries, through moderated user interviews and usability testing, improving usability metrics by 15%  Created detailed agent personas by collaborating with counsellors, enhancing B2B product design  Presented design strategies to stakeholders, securing funding for new UX initiatives  Streamlined project delivery by improving collaboration with cross-functional teams, reducing timelines by 25%.",
+      "degree": "Degree/Certificate",
+      "fieldOfStudy": null,
+      "startYear": "2010",
+      "endYear": "2013",
+      "grade": null
+    },
+    {
+      "institution": "UI-UX Designer / Ceridian - April 2019 - August 2022",
+      "degree": "Degree/Certificate",
+      "fieldOfStudy": null,
+      "startYear": "2019",
+      "endYear": "2022",
+      "grade": null
+    }
+  ]
+}

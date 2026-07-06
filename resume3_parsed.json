@@ -1,0 +1,154 @@
+{
+  "personal_info": {
+    "full_name": "Theresa Cabot",
+    "title": "UX Researcher",
+    "summary": "Dynamic UX Researcher with expertise in user-centric design, boosting engagement by 30%. Proven success in agile environments leading cross-functional teams in tech innovation."
+  },
+  "contact": {
+    "phone": [
+      "(555)555-5555"
+    ],
+    "email": [
+      "Theresa.Cabot@example.com"
+    ],
+    "location": "Los Angeles, CA",
+    "linkedin": null,
+    "github": null,
+    "portfolio": null,
+    "other_links": []
+  },
+  "education": [
+    {
+      "degree": "Master of Science",
+      "field_of_study": "Human-Computer Interaction",
+      "institution": "University of Arts and Sciences",
+      "location": "Chicago, IL",
+      "start_date": null,
+      "end_date": "2020-05",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    },
+    {
+      "degree": "Bachelor of Arts",
+      "field_of_study": "Graphic Design",
+      "institution": "State University",
+      "location": "Springfield, IL",
+      "start_date": null,
+      "end_date": "2018-05",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    }
+  ],
+  "experience": [
+    {
+      "company": "Innovative Design Hub",
+      "position": "UX Researcher",
+      "location": "Los Angeles, CA",
+      "start_date": "2023-09",
+      "end_date": "2025-08",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [
+        "Analyzed user data for engagement trends",
+        "Optimized user satisfaction scores"
+      ],
+      "achievements": [
+        "Increased UX efficiency by 30%"
+      ],
+      "technologies_used": []
+    },
+    {
+      "company": "TechVision Studios",
+      "position": "Interaction Designer",
+      "location": "Long Beach, CA",
+      "start_date": "2021-09",
+      "end_date": "2023-08",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [
+        "Streamlined design processes for efficiency"
+      ],
+      "achievements": [
+        "Designed interfaces boosting user retention 25%",
+        "Collaborated on $50K budget projects"
+      ],
+      "technologies_used": []
+    },
+    {
+      "company": "Digital Innovations LLC",
+      "position": "User Experience Analyst",
+      "location": "Santa Monica, CA",
+      "start_date": "2020-09",
+      "end_date": "2021-08",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [
+        "Led team in a rapid prototyping initiative"
+      ],
+      "achievements": [
+        "Conducted 20+ usability tests monthly",
+        "Enhanced site navigation by 40%"
+      ],
+      "technologies_used": []
+    }
+  ],
+  "skills": {
+    "technical": [
+      "User Experience Research",
+      "Qualitative Data Analysis",
+      "User-Centric Design",
+      "Usability Testing"
+    ],
+    "soft": [],
+    "languages": [
+      "Spanish: Beginner (A1)",
+      "French: Beginner (A1)",
+      "Mandarin: Intermediate (B1)"
+    ],
+    "certifications": [
+      {
+        "name": "Certified UX Professional",
+        "issuer": "UX Design Institute",
+        "date": null,
+        "expiry": null,
+        "credential_id": null
+      },
+      {
+        "name": "Agile Scrum Master",
+        "issuer": "Scrum Alliance",
+        "date": null,
+        "expiry": null,
+        "credential_id": null
+      }
+    ]
+  },
+  "projects": [],
+  "publications": [],
+  "awards": [],
+  "volunteer": [
+    {
+      "organization": "local UX community",
+      "role": "Volunteer",
+      "start_date": null,
+      "end_date": null,
+      "description": "Volunteer in local UX community"
+    },
+    {
+      "organization": "design and tech forums",
+      "role": "Active member",
+      "start_date": null,
+      "end_date": null,
+      "description": "Active member of design and tech forums"
+    }
+  ],
+  "metadata": {
+    "total_experience_years": 5,
+    "seniority_level": "Mid",
+    "primary_domain": "User Experience (UX) Research and Design",
+    "parser_notes": null
+  }
+}

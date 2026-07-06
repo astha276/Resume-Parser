@@ -1,0 +1,72 @@
+{
+  "name": "Laxman Singh",
+  "email": "lslucky906@gmail.com",
+  "phone": "+91-7838882519",
+  "dateOfBirth": "1983-04-15",
+  "gender": null,
+  "currentAddress": "Ghaziabad",
+  "permanentAddress": "Village Jhuranga P.O Masi Dist Almora (Uttarakhand)",
+  "skills": [
+    "AWS EKS and Kubernetes",
+    "AWS Cloud Platform Management",
+    "Infrastructure as Code with Terraform",
+    "Drift troubleshooting and remediation",
+    "Helm Chart to deploy resources",
+    "Network Security Implementation (RBAC, Network Policies, VPC, SG)",
+    "GIT and GitHub Version Control",
+    "CI/CD with Jenkins and GitHub action",
+    "Operating Systems (Windows and Linux)"
+  ],
+  "workExperience": [
+    {
+      "company": "HCL Tech",
+      "designation": "Technical Specialist",
+      "startDate": "7-Feb-2022",
+      "endDate": null,
+      "current": true,
+      "description": "Implemented and deployed AWS Services: EC2, S3, VPC, Subnets, ELB, Route 53, Autoscaling and IAM using terraform. Terraform Drift troubleshooting and remediation, Develop and maintain terraform modules and custom providers. Manage and deploy infrastructure across multiple cloud provider like: AWS, Helm, http, and Kubernetes. Collaborate with deployment teams to integrate terraform with CI/CD tools. Implementing and maintaining EKS cluster and Kubernetes resources using terraform. Container orchestration using AWS EKS and K8s. Installing and designing EKS clusters, maintaining and modifying resources within EKS cluster using terraform. Helm chart to deploy AWS EKS and Kubernetes resources like Ingress, AWS Load Balancer Controller, ALB, NLB, CSI Driver, and External DNS etc. Implemented Ingress-Host and path based routing, SSL Redirect, SSL & TLS Discovery, Ingress-Group, EFS & EBS Static and Dynamic provisioning, Monitoring and logging using cloud watch agent container insights and Fluent Bit. Performing maintenance tasks such as node group version upgrades, EKS cluster version upgrades, and backup and restore operations to ensure cluster reliability. Implementing security measures such as network policies, RBAC, and authentication mechanisms within EKS clusters & kubernetes, ensuring a secure cluster environment. Experience on creating Role and rolebindings, Cluster role and Cluster rolebindings. Binding IAM Users and role with aws-auth ConfigMap using terraform and manually. Configuring and managing EBS and EFS as persistent volumes within EKS clusters using terraform Knowledge of deploying Pods, deployment, StatefulSets, ReplicaSet, Utilized Git, GitBash, GitHub, Bash Scripting, and YAML for version control, build automation, and configuration management, streamlining development and deployment workflows. Effectively utilized AWS services including EC2, S3, Cloud Watch, Cloud Trail, IAM, Elastic Load Balancing, Auto Scaling, Route 53, WAF, ACM, and VPC to optimize infrastructure and enhance application performance. Utilized AWS Lambda for snapshot and volume deletion, AMI de-registration, and stop & start EC2 Instances. Experience of CI/CD pipeline for infrastructure deployment using tools like Git, MVN, Jenkins, Docker engine."
+    },
+    {
+      "company": "Mothersun Sumi InfoTech & Design Ltd.",
+      "designation": "Technology Specialist",
+      "startDate": "March-03-2016",
+      "endDate": "31-Jan-2022",
+      "current": false,
+      "description": "Effectively utilized AWS services including EC2, S3, Cloud Watch, Cloud Trail, IAM, Elastic Load Balancing, Auto Scaling, Route 53, WAF, and VPC to optimize infrastructure and enhance application performance. Implemented best practices for AWS resource provisioning, monitoring, and security to ensure scalability, reliability, and cost-efficiency. AWS Infrastructure provisioning using Terraform. Leveraged Jenkins pipelines to automate Infrastructure delivery, integrating Ansible, Git, Docker, and Tomcat for seamless deployment and orchestration. Managed EKS clusters, ensuring high availability and performance of containerized applications. Performed Linux and Windows server administration tasks, including patch management, troubleshooting, and system optimization. Managed user accounts and permissions in Active Directory, ensuring secure access and compliance with organizational policies. Implemented disaster recovery failover procedures, adjusting resource weightage between production and disaster recovery environments to maintain business continuity. Configured and managed Elastic File System (EFS) volumes, ensuring data availability and integrity across EC2 instances. Configured and managed Elastic Load Balancers (ELB), implementing routing rules and listeners for efficient traffic distribution. Performed data and infrastructure migrations manually, ensuring minimal disruption and maintaining data integrity. Leading and guiding a team of engineers, ensuring effective collaboration and resolution of technical issues. Assisting L1 & L2 Engineers in troubleshooting and escalations, fostering a culture of teamwork and knowledge sharing."
+    },
+    {
+      "company": "CI InfoTech Pvt. Ltd.",
+      "designation": "Sr. Engineer",
+      "startDate": "18-Jul-2014",
+      "endDate": "09-Nov-2015",
+      "current": false,
+      "description": "Administered Windows Server environments, troubleshooting hardware and software issues, and coordinating with OEM vendors for resolution. Configured and managed DHCP, DNS, and Active Directory services, ensuring optimal network performance and user accessibility. Managed file servers, DHCP servers, and DNS servers, ensuring data availability and reliability for organizational operations. Maintained Symantec Backup Server agent, scheduling backup jobs, and performing backups and restores to safeguard critical data. Performed hardware upgrades and resource optimization to enhance system performance and support capacity planning. Developed and maintained installation and configuration procedures, ensuring consistency and reliability across systems. Troubleshot hardware and software problems, providing timely resolution to minimize downtime and maintain operational efficiency. Performed periodic performance reporting, identifying areas for improvement and implementing tuning measures as required."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Government Polytechnic Dwarahat Almora (Uttarakhand)",
+      "degree": "Diploma",
+      "fieldOfStudy": "Computer Science & Engineering",
+      "startYear": "2004",
+      "endYear": "2007",
+      "grade": null
+    },
+    {
+      "institution": null,
+      "degree": "12th",
+      "fieldOfStudy": null,
+      "startYear": null,
+      "endYear": "2002",
+      "grade": null
+    },
+    {
+      "institution": null,
+      "degree": "10th",
+      "fieldOfStudy": null,
+      "startYear": null,
+      "endYear": "2000",
+      "grade": null
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "personal_info": {
+    "full_name": "Isabel Mercado",
+    "title": "Marketing Manager",
+    "summary": null
+  },
+  "contact": {
+    "phone": [
+      "123-456-7890"
+    ],
+    "email": [
+      "hello@reallygreatsite.com"
+    ],
+    "location": "123 Anywhere St., Any City",
+    "linkedin": null,
+    "github": null,
+    "portfolio": null,
+    "other_links": []
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Business Management",
+      "field_of_study": null,
+      "institution": "Wardiere University",
+      "location": null,
+      "start_date": "2020",
+      "end_date": "2023",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    },
+    {
+      "degree": "Bachelor of Business Management",
+      "field_of_study": null,
+      "institution": "Wardiere University",
+      "location": null,
+      "start_date": "2016",
+      "end_date": "2020",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    },
+    {
+      "degree": "Bachelor of Business Management",
+      "field_of_study": null,
+      "institution": "Wardiere University",
+      "location": null,
+      "start_date": "2012",
+      "end_date": "2016",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": [],
+      "activities": []
+    }
+  ],
+  "experience": [
+    {
+      "company": "Arowwai Industries",
+      "position": "Product Design Manager",
+      "location": null,
+      "start_date": "2020",
+      "end_date": "2023",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [],
+      "achievements": [],
+      "technologies_used": []
+    },
+    {
+      "company": "Ingoude Company",
+      "position": "Product Design Manager",
+      "location": null,
+      "start_date": "2019",
+      "end_date": "2020",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [],
+      "achievements": [],
+      "technologies_used": []
+    },
+    {
+      "company": "Timmerman Industries",
+      "position": "Product Design Manager",
+      "location": null,
+      "start_date": "2017",
+      "end_date": "2019",
+      "is_current": false,
+      "employment_type": null,
+      "responsibilities": [],
+      "achievements": [],
+      "technologies_used": []
+    }
+  ],
+  "skills": {
+    "technical": [],
+    "soft": [
+      "Creativity",
+      "Digital Marketing",
+      "Negotiation",
+      "Critical Thinking",
+      "Leadership"
+    ],
+    "languages": [
+      "Spanish",
+      "Arabic",
+      "English"
+    ],
+    "certifications": []
+  },
+  "projects": [],
+  "publications": [],
+  "awards": [
+    {
+      "title": "The Best Employee of the Year",
+      "issuer": "Ingoude Company",
+      "date": "Oct 2019",
+      "description": null
+    },
+    {
+      "title": "The Best Employee of the Year",
+      "issuer": "Timmerman Industries",
+      "date": "May 2015",
+      "description": null
+    }
+  ],
+  "volunteer": [],
+  "metadata": {
+    "total_experience_years": 6,
+    "seniority_level": "Mid-Senior",
+    "primary_domain": "Marketing Management",
+    "parser_notes": "The resume lists three separate 'Bachelor of Business Management' degrees from the same institution with consecutive date ranges, which is unusual. All experience and education descriptions are generic placeholder text ('Lorem ipsum...'). References are provided but not included in the JSON output as per schema."
+  }
+}

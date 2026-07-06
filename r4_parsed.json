@@ -1,0 +1,84 @@
+{
+  "name": "KITTY SALONY",
+  "email": "reeeyaks1998@gmail.com",
+  "phone": "+91-79780 87084, 7682861564",
+  "dateOfBirth": "1998-11-18",
+  "gender": null,
+  "currentAddress": "Flat No-203, suvam Elegence, Suryanagar, Bhubaneswar-751001, Odisha, -23, Odisha",
+  "permanentAddress": null,
+  "skills": [
+    "Social Media Management",
+    "Team Building & Leadership",
+    "Effective Communication",
+    "Excel & Powerpoint",
+    "Public speaking"
+  ],
+  "workExperience": [
+    {
+      "company": "Mycapatain Bangalore, Edtech firm",
+      "designation": "Operation management, Sales",
+      "startDate": "03.02.2020",
+      "endDate": "06.04.2020",
+      "current": false,
+      "description": null
+    },
+    {
+      "company": "Power Mech Projects Limited, Hyderabad",
+      "designation": "Tr. Engineer-PMX",
+      "startDate": "01.12.2020",
+      "endDate": "31.05.2021",
+      "current": false,
+      "description": null
+    },
+    {
+      "company": "Balco Korba O&M Project Site (NTPC GE Power Services Pvt Ltd)",
+      "designation": "Trainee",
+      "startDate": "17.06.2021",
+      "endDate": "11.11.2021",
+      "current": false,
+      "description": null
+    },
+    {
+      "company": "Coca Cola India , HCCB Siliguri kanchankanya Plant",
+      "designation": "Tetrapack mazza line owner",
+      "startDate": "3.01.22",
+      "endDate": "10.04.22",
+      "current": false,
+      "description": null
+    },
+    {
+      "company": "Aditya Aluminium Lapanga (Hindalco), Mumbai",
+      "designation": null,
+      "startDate": "18.06.22",
+      "endDate": null,
+      "current": true,
+      "description": null
+    }
+  ],
+  "education": [
+    {
+      "institution": "SRM University, Kattankulathur, Chennai, TN",
+      "degree": "B.Tech",
+      "fieldOfStudy": "Electrical & Electronics",
+      "startYear": null,
+      "endYear": "2020",
+      "grade": null
+    },
+    {
+      "institution": null,
+      "degree": "Senior Secondary",
+      "fieldOfStudy": null,
+      "startYear": null,
+      "endYear": "2016",
+      "grade": "CBSE, Delhi"
+    },
+    {
+      "institution": null,
+      "degree": "Higher Secondary",
+      "fieldOfStudy": null,
+      "startYear": null,
+      "endYear": "2014",
+      "grade": "CBSE, Delhi"
+    }
+  ]
+}

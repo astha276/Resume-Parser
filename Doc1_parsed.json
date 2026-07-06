@@ -1,0 +1,12 @@
+{
+  "name": null,
+  "email": null,
+  "phone": null,
+  "dateOfBirth": null,
+  "gender": null,
+  "currentAddress": null,
+  "permanentAddress": null,
+  "skills": [],
+  "workExperience": [],
+  "education": []
+}

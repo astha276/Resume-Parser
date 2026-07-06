@@ -1,0 +1,44 @@
+{
+  "name": "Morgan Maxwell",
+  "email": "www.reallygreatsite.com",
+  "phone": "+123-456-7890",
+  "dateOfBirth": null,
+  "gender": null,
+  "currentAddress": "123 Anywhere St., Any City",
+  "permanentAddress": null,
+  "skills": [
+    "Graphic Design",
+    "Typography",
+    "Branding & Identity",
+    "Print & Digital Media",
+    "Project Management"
+  ],
+  "workExperience": [
+    {
+      "company": "Fradel and Spies Company",
+      "designation": "Senior Graphic Designer",
+      "startDate": "June 2022",
+      "endDate": "May 2024",
+      "current": false,
+      "description": "Designed branding materials, marketing collateral, and digital assets, resulting in a 25% increase in client engagement. Collaborated with marketing and product teams to develop visually appealing and effective campaigns. Managed multiple design projects simultaneously, ensuring timely delivery and adherence to brand guidelines."
+    },
+    {
+      "company": "Borcelle Company",
+      "designation": "Graphic Designer",
+      "startDate": "January 2020",
+      "endDate": "March 2022",
+      "current": false,
+      "description": "Created website and mobile app designs that enhanced user experience and increased engagement by 20%. Led the redesign of the company website, resulting in a 30% increase in web traffic and improved user feedback. Conducted client presentations, gathered feedback, and refined design concepts to meet client expectations."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Paucek and Lage University",
+      "degree": "Bachelor of Fine Arts in Graphic Design",
+      "fieldOfStudy": "Graphic Design",
+      "startYear": "2016",
+      "endYear": "2020",
+      "grade": null
+    }
+  ]
+}
